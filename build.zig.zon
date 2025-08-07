@@ -2,7 +2,7 @@
     .name = .vulkan_headers,
     .version = "1.4.324",
     .fingerprint = 0x768d3abf38e4eab1,
-    .minimum_zig_version = "0.15.0-dev.1393+493265486",
+    .minimum_zig_version = "0.15.0-dev.1425+7ee6dab39",
 
     .paths = .{
         "include",
